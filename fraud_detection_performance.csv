@@ -1,0 +1,4 @@
+detection_rule,true_positive,false_positive,false_negative,true_negative
+"Amount and Velocity",35,31698,1455,966812
+"Retrospective Device Count",471,3092,1019,995418
+"Time-Aware Device Count",280,1262,1210,997248
