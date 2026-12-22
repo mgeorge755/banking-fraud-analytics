@@ -4,9 +4,9 @@
 -- Author: Michael George
 -- Database: MySQL 8+
 -- ============================================================
--- Dataset: 1,000,000 banking transactions
--- Objective: Analyze fraud patterns, develop detection rules,
--- and evaluate their performance.
+-- Dataset: 1,000,000 synthetic banking transactions
+-- Objective: Analyze fraud patterns, develop rule-based detection
+-- rules, and evaluate their performance.
 --
 -- Prerequisite: transactions_staging is already populated.
 -- All rates ending in _pct are expressed as percentages.
